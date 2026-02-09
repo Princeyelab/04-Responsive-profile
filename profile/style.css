@@ -1,0 +1,97 @@
+
+
+body{
+  font-family: "Roboto", sans-serif;
+  /* background-color: #ddd; */
+  background-image: linear-gradient(to top, #a8edea 0%, #fed6e3 100%);
+}
+main{
+  padding: 30px;
+}
+h1{
+  color: #e74c3c;
+}
+h2{
+  color: #27ae60;
+}
+ul{
+  list-style: none;
+  padding-left: 0;
+}
+ul li{
+  display: inline-block;
+}
+
+ul li a{
+  font-size: 18px;
+  margin: 0 10px;
+}
+.vp{
+  position: relative;
+  background: white;
+  width: 600px;
+  text-align: center;
+  padding: 30px;
+  margin: auto;
+  margin-bottom: 20px ;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px;
+transition: transform 0.4s ease;
+}
+.vp:hover {
+  transform: scale(1.1);       /* Grossit à 110% au survol */
+}
+
+img{
+  width: 100px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+}
+a{
+  text-decoration: none;
+  /* border: 1px solid red; */
+  padding: 5px 8px;
+  background-color: #3498db;
+  color: white;
+  font-size: 12px;
+  border-radius: 8px;
+
+
+}
+a:hover{
+  background-color: white;
+  color: #3498db;
+  border: 2px solid #3498db;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+.foo{
+  margin-bottom: 40px;
+}
+/* .link{
+  width: 200px;
+  height: 30px;
+} */
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .vp {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .vp {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .vp {
+    width: 300px;
+  }
+}
